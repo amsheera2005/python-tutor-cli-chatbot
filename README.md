@@ -24,23 +24,23 @@ A command-line Python tutor powered by Google's Gemini API. It streams answers a
 2. Open a terminal in the project folder.
 3. Install dependencies:
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+pip install -r requirements.txt
+```
 
 4. Create your local environment file:
 
-   **Windows PowerShell**
+**Windows PowerShell**
 
-   ```powershell
-   Copy-Item .env.example .env
-   ```
+```powershell
+Copy-Item env.example .env
+```
 
-   **macOS/Linux**
+**macOS/Linux**
 
-   ```bash
-   cp .env.example .env
-   ```
+```bash
+cp env.example .env
+```
 
 5. Open `.env` and replace `your_gemini_api_key_here` with your own Gemini API key. Never commit or share `.env`.
 
@@ -57,7 +57,7 @@ The `.env` file supports these settings:
 | `INPUT_PRICE_PER_MILLION` | Input price per million tokens, in USD | `0` |
 | `OUTPUT_PRICE_PER_MILLION` | Output price per million tokens, in USD | `0` |
 
-The default zero prices make the displayed estimate `$0.00`; this is a configurable estimate, not a guarantee that API usage is free. Gemini free-tier access and quotas depend on Google's current terms and limits. Set the price variables to the applicable rates if you use paid billing.
+The default zero prices make the displayed estimate `$0.00`. This is a configurable estimate, not a guarantee that API usage is free. Gemini free-tier access and quotas depend on Google's current terms and limits. Set the price variables to the applicable rates if you use paid billing.
 
 ## Run
 
@@ -73,27 +73,27 @@ Example commands inside the chatbot:
 /quit   Exit the chatbot
 ```
 
-## Run tests
+## Run Tests
 
 ```bash
-python -m unittest discover -s tests -v
+python -m unittest -v test_chatbot
 ```
 
 ## Screenshots
 
-These are genuine terminal screenshots captured while running the chatbot:
+These are genuine terminal screenshots captured while running the chatbot.
 
 ### Chat and follow-up conversation
 
-![Chat session 1](screenshots/chat-session-1.webp)
+![Chat session 1](chat-session-1.webp)
 
-![Chat session 2](screenshots/chat-session-2.webp)
+![Chat session 2](chat-session-2.webp)
 
-![Chat session 3](screenshots/chat-session-3.webp)
+![Chat session 3](chat-session-3.webp)
 
 ### Reset command
 
-![Reset command](screenshots/reset-command.webp)
+![Reset command](reset-command.webp)
 
 ## Technologies
 
